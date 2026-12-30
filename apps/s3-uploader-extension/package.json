@@ -11,12 +11,12 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "@contentful/app-sdk": "^4.51.4",
+    "@contentful/app-sdk": "^4.76.1",
     "@contentful/f36-components": "^5.9.1",
     "@contentful/f36-icons": "^5.9.1",
-    "@radix-ui/react-progress": "^1.1.7",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
+    "@radix-ui/react-progress": "^1.2.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-dropzone": "^15.0.0"
   },
   "devDependencies": {
