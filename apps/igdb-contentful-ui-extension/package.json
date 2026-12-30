@@ -14,7 +14,6 @@
     "@contentful/app-sdk": "^4.51.4",
     "@contentful/f36-components": "^5.9.1",
     "@contentful/f36-icons": "^5.9.1",
-    "@contentful/f36-tokens": "^6.1.0",
     "downshift": "^9.2.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
