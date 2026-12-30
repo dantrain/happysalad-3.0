@@ -37,5 +37,6 @@ backups/
 apps/web/types/graphql-types.ts
 
 # Claude
-.claude/
-CLAUDE.md
+.claude/*
+!.claude/skills/
+CLAUDE.local.md
