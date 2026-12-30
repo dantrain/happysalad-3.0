@@ -28,6 +28,6 @@
     ]
   },
   "devDependencies": {
-    "turbo": "^2"
+    "turbo": "^2.11.18"
   }
 }
